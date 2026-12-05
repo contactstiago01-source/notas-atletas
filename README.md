@@ -1,12 +1,22 @@
-## 📈 Evolução do projeto
+# Notas dos Atletas — Evolução do Projeto
 
-Este projeto foi inicialmente desenvolvido utilizando uma estrutura
-mais direta de repetição e processamento.
+Repositório de estudo em JavaScript que registra a evolução de uma solução para processar notas de atletas e calcular a média válida, descartando a menor e a maior nota.
 
-Posteriormente, o código foi refatorado para melhorar:
+## Objetivo
+Praticar lógica de programação, arrays, funções, ordenação e organização de código.
 
+## Histórico de evolução
+O projeto começou com uma implementação direta e foi refatorado para melhorar:
 - Separação de responsabilidades;
 - Reutilização de funções;
-- Legibilidade;
-- Organização do código;
-- Manutenção e expansão futura.
+- Legibilidade e manutenção;
+- Facilidade de expansão.
+
+## Tecnologias
+- JavaScript (ES6+)
+
+## Situação atual
+Este repositório contém a documentação da evolução. A implementação executável está no repositório [notasatletas](https://github.com/contactstiago01-source/notasatletas).
+
+---
+Projeto de estudo — Tiago Caetano Melo.
