@@ -1,5 +1,9 @@
 # Notas dos Atletas — Evolução do Projeto
 
+> **Categoria:** Estudos e exercícios  
+> **Área:** lógica de programação e JavaScript  
+> **Papel deste repositório:** registro da evolução e documentação do exercício.
+
 Repositório de estudo em JavaScript que registra a evolução de uma solução para processar notas de atletas e calcular a média válida, descartando a menor e a maior nota.
 
 ## Objetivo
