@@ -1,26 +1,33 @@
-# Notas dos Atletas — Evolução do Projeto
+# Notas dos Atletas | Documentação da Evolução
 
-> **Categoria:** Estudos e exercícios  
-> **Área:** lógica de programação e JavaScript  
-> **Papel deste repositório:** registro da evolução e documentação do exercício.
+**Categoria:** Projeto acadêmico e registro de aprendizagem  
+**Área:** Lógica de Programação | JavaScript
 
-Repositório de estudo em JavaScript que registra a evolução de uma solução para processar notas de atletas e calcular a média válida, descartando a menor e a maior nota.
+Este repositório documenta a evolução de um exercício de cálculo da média de notas de atletas. O objetivo é registrar o raciocínio, as melhorias de organização e os conceitos praticados durante a implementação.
 
-## Objetivo
-Praticar lógica de programação, arrays, funções, ordenação e organização de código.
+## Objetivo do exercício
 
-## Histórico de evolução
-O projeto começou com uma implementação direta e foi refatorado para melhorar:
-- Separação de responsabilidades;
-- Reutilização de funções;
-- Legibilidade e manutenção;
-- Facilidade de expansão.
+Receber as notas de cada atleta, ordenar os valores, descartar a menor e a maior pontuação e calcular a média das notas restantes.
 
-## Tecnologias
-- JavaScript (ES6+)
+## Conceitos estudados
 
-## Situação atual
-Este repositório contém a documentação da evolução. A implementação executável está no repositório [notasatletas](https://github.com/contactstiago01-source/notasatletas).
+- Arrays e manipulação de coleções.
+- Ordenação de valores.
+- Funções e separação de responsabilidades.
+- Reutilização de código.
+- Legibilidade e manutenção.
+
+## Organização dos repositórios relacionados
+
+- **[notasatletas](https://github.com/contactstiago01-source/notasatletas):** contém a implementação executável do exercício.
+- **Este repositório:** mantém a documentação e o registro da evolução.
+
+A separação preserva o histórico de aprendizagem e deixa explícito onde está o código executável.
+
+## Estado atual
+
+Este repositório é documental. Para executar o algoritmo, acesse o repositório de implementação indicado acima.
 
 ---
-Projeto de estudo — Tiago Caetano Melo.
+
+Projeto acadêmico de **Tiago Caetano Melo**.
